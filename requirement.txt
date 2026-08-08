@@ -1,0 +1,11 @@
+streamlit
+torch
+transformers
+datasets
+evaluate
+accelerate
+pandas
+numpy
+scikit-learn
+sentencepiece
+huggingface_hub
